@@ -1,0 +1,2 @@
+# No third-party runtime dependencies.
+# The app uses only the Python standard library (tkinter, ctypes, hashlib, shutil).
