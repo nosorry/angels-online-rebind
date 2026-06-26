@@ -201,3 +201,9 @@ ctypes); no third-party packages are bundled.
 The backend (DIK table, binding map, file engine, conflict detection, paths) is
 covered by unit tests against synthetic fixtures. An optional real-binary test
 runs only if a real `angel.dat` is present and is skipped otherwise.
+
+---
+
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=nosorry.angels-online-rebind" alt="Page views" />
+</p>
